@@ -18,4 +18,4 @@ Used Libraries:
 [Picasso](http://square.github.io/picasso/)
 [About Page](https://github.com/medyo/android-about-page)
 [Google Material Design](https://developer.android.com/design/material/index.html)
-[AndroidPdfViewer] (https://github.com/barteksc/AndroidPdfViewer)
+[AndroidPdfViewer](https://github.com/barteksc/AndroidPdfViewer)
